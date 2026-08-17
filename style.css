@@ -1,0 +1,185 @@
+@font-face {
+    font-family: 'Nico';
+    src: url('Fontes/nicomoji/NicoMoji-Regular.ttf') format('truetype');
+    font-weight: normal;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    background-color: #142E2F;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #5CD5D9 0%, #142E2F 30%, #142E2F 100%);
+}
+.Home{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+}
+.home_style, .servicos_style, .suporte_style, .quemsomos_style, .login_style{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 24px;
+    border-radius: 100px;
+    background-color: #9BD4CF;
+    padding: 5px 50px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+}
+
+
+
+.retangulo1 {
+    width: 100%;
+    height: 90px;
+    background-color: #142E2F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    
+}   
+
+.intro{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    padding: 0 60px;
+    box-sizing: border-box;
+    gap: 40px;
+}
+
+.intro_2{
+    position: relative;
+}
+.coluna_esquerda{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+.retangulo_intro2{
+    width: 40%;
+    background-color: #9BD4CF;
+    border-radius: 80px;
+    justify-content: center;
+    padding: 10px 15px;
+    box-sizing: border-box;  
+}
+.intro_texto{
+    color: #000000;
+    font-family: 'Open Sans';
+    font-size: 16px;
+    margin-top: 25px;
+    font-family: 'Libre Baskerville', serif;  
+}
+.nuvem{
+    width: 10%;
+    height: auto;
+}
+.Empresa{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+    justify-content: flex-start;
+}
+.retangulo_empresa{
+    width: 90%;
+    background-color: #4880D3;
+    text-align: center;
+    padding: 20px 20;
+    margin: 30px auto;
+    border-radius: 100px;
+    color: #ffffff;
+    font-family: 'Nico', sans-serif;
+    font-size: 25px;
+    
+    
+}
+
+.retangulo_intro3{
+    min-height: 300px;
+    margin-top: 50px;
+    margin-left: auto;
+    background-color: #9BD4CF;
+    border-radius: 80px;
+    justify-content: center;
+    padding: 25px 25px 60px 25px;
+    box-sizing: border-box;
+
+}
+
+
+.avatar{
+    position: absolute;
+    bottom: -100px;
+    right: -20px;
+    width: 18%;
+}
+.intro_2{
+    color: #000000;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    margin-top: 25px;
+    font-family: 'Libre Baskerville', serif;  
+}
+
+@media (max-width: 768px) {
+    .secao-intro {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+.sociais{
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.retangulo_footer{
+    width: 100%;
+    height: 130px;
+    background-color: #63c0c4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+
+}
+.whats{
+    width: 45px;
+    height: auto;
+    margin-right: 20px;
+}
+.x{
+    width: 45px;
+    height: auto;
+    margin-right: 20px;
+}
+.insta{
+    width: 45px;
+    height: auto;
+    margin-right: 20px;
+}

@@ -1,0 +1,173 @@
+@font-face {
+    font-family: 'Nico';
+    src: url('Fontes/nicomoji/NicoMoji-Regular.ttf') format('truetype');
+    font-weight: normal;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    background-color: #142E2F;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #5CD5D9 0%, #142E2F 30%, #142E2F 100%);
+}
+.Home{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+}
+.home_style, .servicos_style, .suporte_style, .quemsomos_style, .login_style{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 24px;
+    border-radius: 100px;
+    background-color: #9BD4CF;
+    padding: 5px 50px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+}
+
+.retangulo1 {
+    width: 100%;
+    height: 90px;
+    background-color: #142E2F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+}
+
+.Empresa{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+    justify-content: flex-start;
+}
+.retangulo_empresa{
+    width: 60%;
+    background-color: #4880D3;
+    text-align: center;
+    padding: 10px 20px;
+    margin: 15px auto 30px;
+    border-radius: 100px;
+    color: #ffffff;
+    font-family: 'Nico', sans-serif;
+    font-size: 25px;
+    box-sizing: border-box;
+}
+
+.sociais{
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.retangulo_footer{
+    width: 100%;
+    height: 130px;
+    background-color: #63c0c4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+.whats{
+    width: 45px;
+    height: auto;
+    margin-right: 20px;
+}
+.x{
+    width: 45px;
+    height: auto;
+    margin-right: 20px;
+}
+.insta{
+    width: 45px;
+    height: auto;
+    margin-right: 20px;
+}
+
+/* Seção de serviços */
+.servicos_container{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 60px;
+}
+
+.servicos_linha{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.servicos_linha_centro{
+    justify-content: center;
+}
+
+.servico_bloco{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 480px;
+}
+
+.servico_topo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.servico_icone{
+    width: 95px;
+    height: auto;
+}
+
+.servico_topo h2{
+    color: #ffffff;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 26px;
+    margin: 0;
+}
+
+.servico_desc{
+    background-color: #9BD4CF;
+    border-radius: 80px;
+    margin-top: 20px;
+    margin-left: 40px;
+    padding: 25px 30px;
+    box-sizing: border-box;
+    color: #000000;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .servicos_linha {
+        flex-direction: column;
+        align-items: center;
+    }
+    .servico_desc{
+        margin-left: 0;
+    }
+}
